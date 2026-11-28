@@ -1,0 +1,106 @@
+package CS193Project;
+import java.io.IOException;
+import java.io.BufferedInputStream;
+import java.io.BufferedReader;
+import java.io.BufferedOutputStream;
+import java.io.InputStreamReader;
+import java.io.OutputStreamWriter;
+import java.io.BufferedWriter;
+
+public class main {
+    public static void main(String[] args) {
+        PurdueDining dining = new PurdueDining();
+
+        BufferedReader reader = new BufferedReader(new InputStreamReader(System.in));
+        BufferedWriter writer = new BufferedWriter(new OutputStreamWriter(System.out));
+
+        //Variables
+        String favoriteFood = null;
+        String preferredDiningHall = null;
+        int height = 0;
+        int weight = 0;
+        int metabolismRate = 0;
+        int remainingCalories = 0;
+        int age = 1;
+        boolean isMale = false; // true for male, false for female
+        String lifeStyle = "sedentary";
+
+
+        try {
+            System.out.print("Enter your favorite food: ");
+            favoriteFood = reader.readLine();
+        } catch (IOException e) {
+            System.out.println(e.getMessage());
+        }
+
+        try {
+            System.out.print("Enter your preferred dining hall: ");
+            preferredDiningHall = reader.readLine();
+        } catch (IOException e) {
+            System.out.println(e.getMessage());
+        }
+        try {
+            System.out.print("Enter your height (in centimeters): ");
+            height = Integer.parseInt(reader.readLine());
+        } catch (IOException e) {
+            System.out.println(e.getMessage());
+        } catch (NumberFormatException e) {
+            System.out.println("Invalid height format.");
+        }
+
+        try {
+            System.out.print("Enter your weight (in kilograms): ");
+            weight = Integer.parseInt(reader.readLine());
+        } catch (IOException e) {
+            System.out.println(e.getMessage());
+        } catch (NumberFormatException e) {
+            System.out.println("Invalid weight format.");
+        }
+
+        try {
+            System.out.print("Enter your age: ");
+            age = Integer.parseInt(reader.readLine());
+        } catch (IOException e) {
+            System.out.println(e.getMessage());
+        } catch (NumberFormatException e) {
+            System.out.println("Invalid age format.");
+        }
+
+        try {
+            System.out.print("Are you male? (true/false): ");
+            isMale = Boolean.parseBoolean(reader.readLine());
+        } catch (IOException e) {
+            System.out.println(e.getMessage());
+        } catch (NumberFormatException e) {
+            System.out.println("Invalid gender format.");
+        }
+        try {
+            System.out.print("Enter your lifestyle (sedentary, active, very active): ");
+            lifeStyle = reader.readLine();
+        } catch (IOException e) {
+            System.out.println(e.getMessage());
+        }
+
+
+        if(isMale) {
+            metabolismRate = (int) (10.0 * weight + (6.25 * height) - (5 * age) + 5);
+        } else {
+            metabolismRate = (int) (10.0 * weight + (6.25 * height) - (5 * age) - 161);
+        }
+        switch(lifeStyle) {
+            case "sedentary":
+                metabolismRate = (int) (metabolismRate * 1.2);
+                break;
+            case "active":
+                metabolismRate = (int) (metabolismRate * 1.55);
+                break;
+            case "very active":
+                metabolismRate = (int) (metabolismRate * 1.9);
+                break;
+            default:
+                System.out.println("Invalid lifestyle.");
+        }
+        System.out.println("Your estimated daily calorie needs (including activity) are: " + metabolismRate + " calories.");
+
+    }
+}
