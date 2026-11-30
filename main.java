@@ -1,8 +1,6 @@
 package CS193Project;
 import java.io.IOException;
-import java.io.BufferedInputStream;
 import java.io.BufferedReader;
-import java.io.BufferedOutputStream;
 import java.io.InputStreamReader;
 import java.io.OutputStreamWriter;
 import java.io.BufferedWriter;
@@ -104,14 +102,14 @@ public class main {
         }
 
 
-        if(isMale) {
+        if (isMale) {
             metabolismRate = (int) (10.0 * weight + (6.25 * height) - (5 * age) + 5);
             sugarAmount = 36;
         } else {
             metabolismRate = (int) (10.0 * weight + (6.25 * height) - (5 * age) - 161);
             sugarAmount = 25;
         }
-        switch(lifeStyle) {
+        switch (lifeStyle) {
             case "sedentary":
                 metabolismRate = (int) (metabolismRate * 1.2);
                 break;
@@ -127,3 +125,6 @@ public class main {
         System.out.println("Your estimated daily calorie needs (including activity) are: " + metabolismRate + " calories.");
 
     }
+}
+
+
