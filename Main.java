@@ -48,16 +48,16 @@ public class main {
         double sugarAmount = 0;
 
 
-        try {
-            System.out.print("Enter your favorite food: ");
-            favoriteFood = reader.readLine();
-        } catch (IOException e) {
-            System.out.println(e.getMessage());
-        }
-
+        System.out.println("Entering your preferred dining hall will recommend things available there.");
         try {
             System.out.print("Enter your preferred dining hall: ");
             preferredDiningHall = reader.readLine();
+        } catch (IOException e) {
+            System.out.println(e.getMessage());
+        }
+        try {
+            System.out.print("Enter the date (MM-DD-YYYY): ");
+            date = reader.readLine();
         } catch (IOException e) {
             System.out.println(e.getMessage());
         }
@@ -106,8 +106,10 @@ public class main {
 
         if(isMale) {
             metabolismRate = (int) (10.0 * weight + (6.25 * height) - (5 * age) + 5);
+            sugarAmount = 36;
         } else {
             metabolismRate = (int) (10.0 * weight + (6.25 * height) - (5 * age) - 161);
+            sugarAmount = 25;
         }
         switch(lifeStyle) {
             case "sedentary":
@@ -125,4 +127,3 @@ public class main {
         System.out.println("Your estimated daily calorie needs (including activity) are: " + metabolismRate + " calories.");
 
     }
-}
