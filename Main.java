@@ -15,7 +15,6 @@ public class main {
         BufferedWriter writer = new BufferedWriter(new OutputStreamWriter(System.out));
 
         //Variables
-        String favoriteFood = null;
         String preferredDiningHall = null;
         int height = 0;
         int weight = 0;
@@ -24,6 +23,29 @@ public class main {
         int age = 1;
         boolean isMale = false; // true for male, false for female
         String lifeStyle = "sedentary";
+        String date = null;
+
+        //Macros
+        double total_protein = 0;
+        double total_fat = 0;
+        double total_carb = 0;
+        double total_fiber = 0;
+        double total_sugar = 0;
+        double total_calories = 0;
+
+        //Conditions
+        boolean proteinCondition = false;
+        boolean fatCondition = false;
+        boolean carbCondition = false;
+        boolean fiberCondition = false;
+        boolean sugarCondition = false;
+
+        //Ratios
+        double proteinRatio = .8;
+        double fatRatio = .75;
+        double carbRatio = 4;
+        double fiberAmount = 25;
+        double sugarAmount = 0;
 
 
         try {
