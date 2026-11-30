@@ -3,8 +3,6 @@ CS19300 Assignment, will take the nutrients and macros of a serving of food and 
 Beyond just that, it will take into consideration how many calories & macros each serving of food would be and recommend a meal based on that. 
 
 
-<img width="1706" height="1350" alt="image" src="https://github.com/user-attachments/assets/a7bae4e7-528a-4078-8686-8e25bff824a4" />
-
 
 <img width="1160" height="1134" alt="image" src="https://github.com/user-attachments/assets/6e5541f0-6a7a-4897-8313-4fbe32b0770b" />
 
@@ -13,4 +11,34 @@ The problem: this program will try to solve the issue of tracking macros and cal
 
 
 How it works: 
+Basically it will take a lot of biometric data on you. Using your weight and height it will calculate how much calories your should likely consume for a healthy amount. This is changed by factors such as life style, gender, and whether you are deficient in certain macros. The calories are built as more of a reminder since people aim for many different directions when it comes to gaining or losing weight. This tracker will only take into consideration whether you are deficient for the week. 
+
+<img width="1548" height="1252" alt="image" src="https://github.com/user-attachments/assets/948fe27e-6af4-41b6-a001-afe4445a8fc0" />
+
+
+This diagram is followed through with the steps taken within the Purdue Dining Project.
+
+Tech Stack: Java, VSCode, the Purdue Dining API. Most notable libraries and imports used were: buffered readers and writers in order to convey and send data between the user and the program; Certain HTTPS imports were typed with AI tutor ChatGPT. It taught me how to use certain HTTPS client side servers as well as how to retrieve the data that the Purdue Dining API would send out. 
+
+Step by Step instructions - 
+
+Simply clone the Repo and it should work, I did not do this outside of IntelliJ and VSCode so all the logic and stuff should work fine through the terminal. 
+
+Inputs: <img width="1116" height="234" alt="image" src="https://github.com/user-attachments/assets/7b0e5595-e8cf-4cd5-8590-5567f7f70070" />
+
+Height: 180cm
+Weight: 60kg
+Gender: Female
+Activity Level: active
+Dining Hall: Windsor
+
+
+Outputs : <img width="2418" height="796" alt="image" src="https://github.com/user-attachments/assets/fe5b9ccd-1467-479d-a527-e40863810387" />
+
+
+Roadmap: 
+
+
+
+
 
