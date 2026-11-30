@@ -38,6 +38,22 @@ Outputs : <img width="2418" height="796" alt="image" src="https://github.com/use
 
 Roadmap: 
 
+- API implementation [X]
+- Metabolic Rate & Calorie
+intake calculations [X]
+- GUI and what it looks like [X]
+- Storing variables for tracking a week [X]
+- Month long tracking [ ]
+- Making sure each day doesn't exceed the total calories [X]
+- Creating your own workout routine instead of recommending [ ]
+- Concrete or Scientific Macros 
+& nutrients [X]
+- Recommending Favorite food right when calorie goal isn't met [ ]
+-Multiple favorite foods [ ]
+
+Link to DEMO :
+
+
 
 
 
